@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Dhanish Kumar P 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Final+Year+Biomedical+Engineering;QA+Automation+%7C+Selenium+%7C+Java+%7+Frameworks" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Final+Year+Biomedical+Engineering;QA+Automation+%7C+Selenium+%7C+Java" alt="Typing SVG" />
 </p>
 
 <p align="center">
